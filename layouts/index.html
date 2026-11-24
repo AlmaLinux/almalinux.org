@@ -479,7 +479,10 @@
                   style="padding-left: 22px">
                   <h4 class="fw-bold mb-0 pb-2">Software Bill of Materials</h4>
                   <p>
-                    {{ i18n "AlmaLinux OS has implemented SBOM into AlmaLinux Build System to make the build process more secure and possible to trace." }}
+                    {{ i18n "AlmaLinux packages have a Software Bill of Materials (SBOM), and the AlmaLinux Build System keeps a tamper-proof record of the packages it builds." }}
+                    <a href="{{ "/security/sbom" | relLangURL }}"
+                      >{{ i18n "Read more about SBOMs" }}</a
+                    >
                   </p>
                 </div>
               </div>

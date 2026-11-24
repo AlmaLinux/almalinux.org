@@ -50,7 +50,7 @@ Notes for AI agents:
 - [Errata](https://errata.almalinux.org/): security, bug fix, and enhancement advisories
 - [FIPS 140-3 validation](https://almalinux.org/security/fips-certification/): AlmaLinux OS FIPS 140-3 validated modules
 - [Common Criteria certification](https://almalinux.org/security/cc-certification/): AlmaLinux OS Common Criteria certification
-- [SBOM](https://almalinux.org/sbom/): software bills of materials produced by the AlmaLinux Build System
+- [Software Bill of Materials (SBOM)](https://almalinux.org/security/sbom/): SBOMs for packages built on the AlmaLinux Build System and for installer ISOs, in SPDX and CycloneDX, plus tamper-proof build records
 - [Vulnerability disclosure policy](https://almalinux.org/p/vulnerability-disclosure-policy/): how to report a vulnerability
 - [security.txt](https://almalinux.org/.well-known/security.txt): security contacts
 
