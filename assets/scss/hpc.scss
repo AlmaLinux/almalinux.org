@@ -8,64 +8,6 @@
 
 .al-page-hpc {
 
-  // SC26 callout. A thin band under the hero, tinted with the brand
-  // green that the header's event announcement uses (al-motd-event), so it
-  // reads as an event notice. Remove it (and its markup) after SC26.
-  .al-hpc-sc-callout {
-    background: rgba(variables.$al-c-atlantis, 0.12);
-    border-top: 1px solid rgba(variables.$al-c-atlantis, 0.3);
-    padding: 1.5rem 0;
-    font-size: 1rem;
-
-    i {
-      color: variables.$al-c-atlantis;
-    }
-
-    a {
-      color: variables.$al-c-atlantis;
-      font-weight: 600;
-      margin-left: 0.25rem;
-
-      &:hover,
-      &:focus-visible {
-        color: variables.$al-c-atlantis-lighter;
-      }
-    }
-  }
-
-  // Photo beside the text on wider screens, stacked above it on phones.
-  .al-hpc-sc-callout-inner {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1.5rem;
-
-    img {
-      width: 220px;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-      object-position: center top;
-      border-radius: 8px;
-      flex-shrink: 0;
-    }
-
-    @media (max-width: 575.98px) {
-      flex-direction: column;
-      text-align: center;
-
-      img {
-        width: 100%;
-        max-width: 320px;
-      }
-    }
-  }
-
-  .al-hpc-sc-callout-title {
-    font-size: 1.25rem;
-    font-weight: 600;
-    margin-bottom: 0.25rem;
-  }
-
   // Hero
   .al-hpc-hero {
     background: variables.$al-c-black-pearl;
