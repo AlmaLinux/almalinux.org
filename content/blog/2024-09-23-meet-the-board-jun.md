@@ -17,7 +17,7 @@ As you may be aware, last year, [we launched a video series](https://almalinux.o
 
 For our latest board member Q&A video, we interviewed [Jun Yoshida](https://www.linkedin.com/in/jun-yoshida-6b4b5a16/). Jun talks about how he got his start with IT (despite a university major that may surprise you), his history with Unix/Linux, and his hopes for AlmaLinux. Learn a bit more about Jun by watching the video, or check out the transcript below!
 
-{{< youtube id="nr8_mIXWsf0" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Meet the board: Jun Yoshida" >}}
+{{< youtube id="nr8_mIXWsf0" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Meet the board: Jun Yoshida" duration="9:18" >}}
 
 ## Learn more
 

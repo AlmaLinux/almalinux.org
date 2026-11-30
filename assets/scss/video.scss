@@ -1,0 +1,62 @@
+// Embedded YouTube videos (layouts/shortcodes/youtube.html).
+//
+// The shortcode renders each embed as a card (figure.al-video), using the
+// same surface and border as the Release highlights box. The card is
+// centered and is as wide as the shortcode's width parameter, set as an
+// inline width because it differs per embed. Inside it, the video keeps a
+// 16:9 shape, and the caption shows a green "Video" eyebrow, then the
+// title and, when the shortcode is given a duration, the length.
+
+@use "variables";
+
+.al-video {
+  box-sizing: border-box;
+  margin: 1.5rem auto;
+  padding: 0.75rem;
+  background: variables.$al-c-black-pearl;
+  border: 1px solid variables.$al-c-black-pearl-light;
+  border-radius: 10px;
+
+  [data-role="yt-embed"] {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 6px;
+
+    iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  }
+
+  figcaption {
+    margin-top: 0.625rem;
+    padding: 0 0.25rem;
+    text-align: left;
+    font-size: 0.95em;
+    line-height: 1.4;
+  }
+
+  .al-video-eyebrow {
+    display: block;
+    margin-bottom: 0.125rem;
+    font-family: variables.$al-font-family-accent;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: variables.$al-c-brand-secondary;
+  }
+
+  .al-video-duration {
+    white-space: nowrap;
+  }
+
+  // On narrower screens the card fills most of the column.
+  @media screen and (max-width: 991px) {
+    min-width: 90%;
+  }
+}

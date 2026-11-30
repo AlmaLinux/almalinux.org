@@ -1301,5 +1301,12 @@
    "Kernel": "Kernel",
    "Release highlights": "Release highlights",
    "Released": "Released",
-   "What's new": "What's new"
+   "What's new": "What's new",
+   "Video": "Video",
+   "hour": "hour",
+   "hours": "hours",
+   "minute": "minute",
+   "minutes": "minutes",
+   "second": "second",
+   "seconds": "seconds"
 }
