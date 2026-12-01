@@ -133,7 +133,7 @@ To promote any event more widely, including conferences we're attending, add it 
 
 ### Toggling post-event state
 
-Once the event is over, set `post_event: true` in the front matter and fill in `thankyou_quote` and `thankyou_youtube_url`. This automatically shows the thank-you block at the top of the page with a link to the recordings.
+Once the event is over, set `post_event: true` in the front matter and fill in `thankyou_quote` and `thankyou_youtube_url`. This automatically shows the thank-you block at the top of the page with a link to the recordings. The button reads "See the recordings on Youtube" by default. To change it (for a page with a single recording, for example), add `thankyou_youtube_cta: "See the recording"`. Leave out `thankyou_youtube_url` and the button is hidden.
 
 ### Foundation member sponsors
 
