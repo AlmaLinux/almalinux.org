@@ -143,7 +143,7 @@ header:
   - **YouTube ID** - The youtube ID can be allocated from the video link, for example in this video `https://www.youtube.com/watch?v=dQw4w9WgXcQ`, the ID is `dQw4w9WgXcQ`. (the value of "v" is the video ID)
   - `allowFullScreen=true` - Whether the video can activate full screen mode.
   - `autoplay=false` - Whether to automatically play the video. Forces mute to be true.
-  - `class` - The class attribute of the wrapping div element. Specifying removes style attributes from the iframe and its wrapping div.
+  - `class` - An extra class for the video card. When you set it, the card gets no width of its own, so your class needs to set one.
   - `controls=true` - Whether to display the video controls.
   - `end` - The time, in seconds from the video start, when the player should stop playing.
   - `id` - The video id. Optional if provided as the first positional argument.
@@ -151,16 +151,24 @@ header:
   - `loop=false` - Whether to indefinitely repeat the video. Ignores start and end after the first play.
   - `mute=false` - Whether to mute the video. Always true when autoplay is true.
   - `start` - The time, in seconds from the video start, when the player should start playing.
-  - `title` - The title attribute of the iframe element. Defaults to "YouTube video".
-  - `width` - The width of the video, specified in px, %, vw, em, rem, cm, in, mm, pt, or pc.
-  - `height` - The height of the video, specified in px, %, vh, em, rem, cm, in, mm, pt, or pc.
+  - `title` - Required. The video's title, copied from YouTube. See "Why every video needs a title and a duration" below.
+  - `duration` - Required for a single video. The video's length exactly as YouTube shows it, such as `7:56` or `1:02:15`. Leave it out for a playlist, which has no single length.
+  - `width` - The width of the video card as a share of the column, such as `65%`. It can also be px, vw, em, rem, cm, in, mm, pt, or pc.
+  - `height` - No longer used. Every video is 16:9, so its height follows from the width. Older posts still pass it, and it's ignored.
 
   For example:
 
   ```html
-  {{< youtube id="Video ID" width="45%" height="25%" autoplay="false"
-  controls="true" mute="false" title="I love AlmaLinux" >}}
+  {{< youtube id="Video ID" width="65%" autoplay="false" controls="true"
+  mute="false" title="I love AlmaLinux" duration="7:56" >}}
   ```
+
+  Every video is shown as a centered card with a green "Video" label, the title, and the length underneath, so you don't need to add your own `<figure>` or caption around it.
+
+  **Why every video needs a title and a duration**
+  - The `title` is the only label the video has. Sighted readers see it in the caption, and it's also the name screen readers announce for the card and for the video player itself. Without it, the card has no caption, and someone using a screen reader who tabs into the player only hears "YouTube video", with no way to tell one video from another.
+  - The `duration` tells readers how long the video is before they press play, so they can decide whether to watch it now. Sighted readers see it as "(7:56)". Screen readers don't read that as a length (it can sound like a time of day), so the site hides it from them and reads "7 minutes 56 seconds" instead. That spoken version is built from the `duration` you enter, so a missing or mistyped duration means screen reader users get no length, or the wrong one.
+  - Hugo can't look either one up from YouTube when it builds the site, so they have to be typed into the post. Copy the title from the video's YouTube page, and the length from the bottom corner of the video's thumbnail or player.
 
 ### Some notes about content
 

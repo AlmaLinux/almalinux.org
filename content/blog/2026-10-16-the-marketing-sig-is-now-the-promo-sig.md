@@ -21,7 +21,7 @@ If you haven't run into us before, the Marketing SIG is one of the many SIGs (Sp
 
 We keep AlmaLinux branding consistent, handle outreach, and look after AlmaLinux's public presence. Our goal is to make it easy for the people who need a free enterprise Linux distribution to find us. I sat down with one of our members a little bit ago and we talked about the Promo SIG and what we do in this Q&A video.
 
-{{< youtube id="J7JzHVkRSe0" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="AlmaLinux Promo SIG - Deshea and benny Q&A" >}}
+{{< youtube id="J7JzHVkRSe0" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="AlmaLinux Promo SIG - Deshea and benny Q&A" duration="5:21" >}}
 
 Here are some examples of what the Promo SIG does:
 
