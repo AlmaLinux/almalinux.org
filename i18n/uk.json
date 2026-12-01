@@ -1082,8 +1082,6 @@
     "Get AlmaLinux Vagrant boxes": "Отримайте Vagrant-бокси AlmaLinux",
     "To use them by name, set the VAGRANT_SERVER_URL environment variable to ": "Щоб використовувати їх за іменем, встановіть значення змінної середовища VAGRANT_SERVER_URL на ",
     "You can get AlmaLinux OS Vagrant boxes from the AlmaLinux Vagrant box catalog at the link provided: ": "Ви можете завантажити Vagrant-бокси з ОС AlmaLinux із каталогу Vagrant-боксів AlmaLinux за вказаним посиланням: ",
-    "Find us at SC26": "Знайдіть нас на виставці SC26",
-    "Nov 16 to 19, booth #1704": "16–19 листопада, стенд №1704",
     "Add the Creative Installer": "Додати Creative Installer",
     "AlmaLinux for Media and Entertainment": "AlmaLinux для медіа та розваг",
     "Join the M&E SIG": "Приєднуйтесь до M&E SIG",
@@ -1269,10 +1267,6 @@
     "HPC & AI SIG wiki page": "Вікі-сторінка робочої групи HPC & AI SIG",
     "Install NVIDIA drivers and CUDA": "Встановити драйвери NVIDIA та CUDA",
     "Running AlmaLinux at your site, or building HPC systems on it? Support the project as a member of the AlmaLinux OS Foundation.": "Ви використовуєте AlmaLinux у своїй організації або створюєте на її базі системи високої обчислювальної потужності (HPC)? Підтримайте проєкт, ставши членом AlmaLinux OS Foundation.",
-    "See our SC26 plans": "Ознайомтеся з нашими планами щодо SC26",
-    "Come say hi at booth #1704, or catch benny's talk on Tuesday, November 17.": "Завітайте до нас на стенд №1704 або відвідайте виступ Бенні у вівторок, 17 листопада.",
-    "Coming to SC26 in Chicago?": "Збираєтеся відвідати SC26 у Чикаго?",
-    "Jonathan Wright giving two thumbs up behind the AlmaLinux booth table at SC": "Джонатан Райт піднімає обидва великі пальці за столом стенду AlmaLinux на виставці SC",
     "AlmaLinux 10.1 and later support Btrfs, so EL10 systems running Btrfs, including Oracle Linux, can switch without changing filesystems.": "AlmaLinux 10.1 та новіші версії підтримують Btrfs, тому системи EL10, що працюють на Btrfs, зокрема Oracle Linux, можуть перейти на нову версію без зміни файлової системи.",
     "AlmaLinux 10 adds a few things on top of RHEL compatibility: an x86_64_v2 build for older hardware that RHEL 10 drops, and Btrfs support, including booting from a Btrfs volume. It runs on x86_64, aarch64, ppc64le, and s390x.": "Окрім сумісності з RHEL, AlmaLinux 10 пропонує кілька додаткових можливостей: збірку x86_64_v2 для застарілого обладнання, підтримку якого RHEL 10 більше не забезпечує, а також підтримку файлової системи Btrfs, зокрема завантаження з тома Btrfs. Система працює на архітектурах x86_64, aarch64, ppc64le та s390x.",
     "AlmaLinux is free for anyone to download and run, on one workstation or a thousand compute nodes, with no subscription manager or license tracking. It's just as free and easy to get involved: the project is governed by its members, roadmap discussions happen in public, and HPC users are welcome to help shape them.": "AlmaLinux можна безкоштовно завантажити та використовувати будь-кому — як на одній робочій станції, так і на тисячі обчислювальних вузлів — без необхідності користуватися системою управління підписками чи відстежувати ліцензії. Приєднатися до проєкту так само просто й безкоштовно: управління проєктом здійснюють його учасники, обговорення дорожньої карти відбуваються публічно, і користувачі HPC можуть долучитися до їхнього формування.",
@@ -1294,5 +1288,12 @@
     "The validation was sponsored by TuxCare, a founding AlmaLinux platinum sponsor. TuxCare covered the considerable cost and engineering effort, and makes the validated packages available to the community for non-commercial use.": "Проведення валідації відбулося за підтримки компанії TuxCare — одного з засновників та платинового спонсора AlmaLinux. TuxCare покрила значні витрати та забезпечила необхідні технічні ресурси, а також надає валідовані пакети спільноті для некомерційного використання.",
     "TuxCare": "TuxCare",
     "TuxCare, the founding sponsor of the AlmaLinux OS Project, provides tailored support to enhance the performance, security, and reliability of your AlmaLinux workloads.": "Компанія TuxCare, спонсор-засновник проєкту операційної системи AlmaLinux, надає індивідуальну підтримку для підвищення продуктивності, безпеки та надійності ваших робочих навантажень на AlmaLinux.",
-    "For more information, see the AlmaLinux wiki:": "Докладнішу інформацію дивіться на вікі-сторінці AlmaLinux:"
+    "For more information, see the AlmaLinux wiki:": "Докладнішу інформацію дивіться на вікі-сторінці AlmaLinux:",
+    "Arches": "Арки",
+    "Compatible": "Сумісний",
+    "Full release notes on the wiki": "Повні примітки до випуску на вікі",
+    "Kernel": "Kernel",
+    "Release highlights": "Основні моменти релізу",
+    "Released": "Випущено",
+    "What's new": "Що нового"
 }
