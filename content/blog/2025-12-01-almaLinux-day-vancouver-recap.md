@@ -31,50 +31,23 @@ We also had an amazing group of speakers! Thank you to everyone who submitted a 
 
 Watch the individual sessions below, or find [the full AlmaLinux Day: Vancouver playlist on Youtube](https://www.youtube.com/watch?v=vOHII_pax0I&list=PLqKzWfm6zyltyY1kcVB66K4-qunmfNSmh).
 
-<figure>
-  {{< youtube id="vOHII_pax0I" width="65%" height="36%" autoplay="false" controls="true" mute="false" >}}
-  <figcaption>Opening session: What is AlmaLinux?</figcaption>
-</figure>
+{{< youtube id="vOHII_pax0I" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Who Is AlmaLinux?" duration="7:17" >}}
 
-<figure>
-  {{< youtube id="_5wjvzdfb-0" width="65%" height="36%" autoplay="false" controls="true" mute="false" >}}
-  <figcaption>AlmaLinux 💚 NVIDIA: Powerfully pushing pixels easily!</figcaption>
-</figure>
+{{< youtube id="_5wjvzdfb-0" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="AlmaLinux 💚 NVIDIA: Powerfully pushing pixels easily!" duration="31:47" >}}
 
-<figure>
-  {{< youtube id="1ZH3ZdHJILY" width="65%" height="36%" autoplay="false" controls="true" mute="false" alt="Meet the board: Jack Aboutboul" >}}
-  <figcaption>AlmaLinux for Always-On VFX Pipelines</figcaption>
-</figure>
+{{< youtube id="1ZH3ZdHJILY" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="AlmaLinux for Always-On VFX Pipelines" duration="30:54" >}}
 
-<figure>
-  {{< youtube id="esBTfTwtGTs" width="65%" height="36%" autoplay="false" controls="true" mute="false" alt="Meet the board: Jack Aboutboul" >}}
-  <figcaption>The Perfect Open Source Toolkit for Container Monitoring</figcaption>
-</figure>
+{{< youtube id="esBTfTwtGTs" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="The Perfect Open Source Toolkit for Container Monitoring" duration="29:28" >}}
 
-<figure>
-  {{< youtube id="FoDYkA8rDCA" width="65%" height="36%" autoplay="false" controls="true" mute="false" alt="Meet the board: Jack Aboutboul" >}}
-  <figcaption>Security Requirements for Linux Workstations</figcaption>
-</figure>
+{{< youtube id="FoDYkA8rDCA" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Security Requirements for Linux Workstations" duration="43:59" >}}
 
-<figure>
-  {{< youtube id="rGM7Z85nXGw" width="65%" height="36%" autoplay="false" controls="true" mute="false" alt="Meet the board: Jack Aboutboul" >}}
-  <figcaption>Choosing your Open Source: Common good or corporate good</figcaption>
-</figure>
+{{< youtube id="rGM7Z85nXGw" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Choosing your Open Source: Common good or corporate good" duration="32:37" >}}
 
-<figure>
-  {{< youtube id="E20UGQgvgnc" width="65%" height="36%" autoplay="false" controls="true" mute="false" alt="Meet the board: Jack Aboutboul" >}}
-  <figcaption>Workshop! KDE, NVIDIA, and AlmaLinux OS 10.1</figcaption>
-</figure>
+{{< youtube id="E20UGQgvgnc" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Workshop! KDE, NVIDIA, and AlmaLinux OS 10.1" duration="55:27" >}}
 
-<figure>
-  {{< youtube id="2bS33CHApek" width="65%" height="36%" autoplay="false" controls="true" mute="false" alt="Meet the board: Jack Aboutboul" >}}
-  <figcaption>Linux in VFX: A Panel on Pain, Power, and Progress</figcaption>
-</figure>
+{{< youtube id="2bS33CHApek" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Linux in VFX: A Panel on Pain, Power, and Progress" duration="56:41" >}}
 
-<figure>
-  {{< youtube id="BxQUn9VuIx4" width="65%" height="36%" autoplay="false" controls="true" mute="false" alt="Meet the board: Jack Aboutboul" >}}
-  <figcaption>A Strategic Playbook for Large-Scale Linux Migrations with AlmaLinux</figcaption>
-</figure>
+{{< youtube id="BxQUn9VuIx4" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="A Strategic Playbook for Large-Scale Linux Migrations with AlmaLinux" duration="25:08" >}}
 
 ### Swag
 

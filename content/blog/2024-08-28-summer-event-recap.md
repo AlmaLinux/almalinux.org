@@ -28,7 +28,7 @@ We've attended quite a few events in the US this summer! In June, we attended [S
 
 {{< figure src="/blog-images/2024/08_events_roundup/aswfosd-benny.jpeg" width="45%" title="benny speaking at Open Source Days" >}}
 
-{{< youtube id="2nwLZnH8PNA" width="45%" height="30%" autoplay="false" controls="true" mute="false" title="AlmaLinux the First Three Years and Beyond" >}}
+{{< youtube id="2nwLZnH8PNA" width="45%" height="30%" autoplay="false" controls="true" mute="false" title="AlmaLinux the First Three Years and Beyond" duration="11:30" >}}
 
 ## SIGGRAPH
 

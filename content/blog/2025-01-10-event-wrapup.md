@@ -23,7 +23,7 @@ The last quarter (plus the end of September) of 2024 was packed with big events 
 
  I also gave a talk at this event! You can watch it below, if you'd like.
 
-{{< youtube id="BnahLVOhkzw" width="65%" height="36%" autoplay="false" controls="true" mute="false" alt="Choosing your open Source: Common Good or Corporate Good - benny Vasquez" >}}
+{{< youtube id="BnahLVOhkzw" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Choosing your open Source: Common Good or Corporate Good - benny Vasquez" duration="30:59" >}}
 
 ### All Things Open
 
@@ -42,7 +42,7 @@ The AlmaLinux user group in Japan has been busy this year as well, attending all
 
 {{< figure src="/blog-images/2025/opensuseasia.jpeg" width="45%" alt="AlmaLinux at openSUSE.Asia" >}}
 
-{{< youtube id="5AZ1CcrlT1E" width="65%" height="36%" autoplay="false" controls="true" mute="false" alt="AlmaLinux in Japan: Progress and Achievements Over the Past Year - Yohei Suzuki & Takanori Suzuki" >}}
+{{< youtube id="5AZ1CcrlT1E" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="AlmaLinux in Japan: Progress and Achievements Over the Past Year - Yohei Suzuki & Takanori Suzuki" duration="32:02" >}}
 
 ### SeaGL
 

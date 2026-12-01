@@ -49,7 +49,7 @@ Take a look at the membership tiers, and then chose your level: https://almalinu
 
 (in case video is more your style, I also [recorded a quick Q&A video](https://youtu.be/KkrVkDnaIM4))
 
-{{< youtube id="KkrVkDnaIM4" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Board election FAQs" >}}
+{{< youtube id="KkrVkDnaIM4" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="The 2025 AlmaLinux Board Elections - quick FAQs" duration="3:24" >}}
 
 ## Being a Board Member
 

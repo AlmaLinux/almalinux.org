@@ -3,7 +3,7 @@
 
   @param {bool} [allowFullScreen=true] Whether the iframe element can activate full screen mode.
   @param {bool} [autoplay=false] Whether to automatically play the video. Forces mute to be true.
-  @param {string} [class] The class attribute of the wrapping div element. When specified, removes the style attributes from the iframe element and its wrapping div element.
+  @param {string} [class] An extra class for the video card (the figure element). When specified, the card gets no width style, so the class sets the width.
   @param {bool} [controls=true] Whether to display the video controls.
   @param {int} [end] The time, measured in seconds from the start of the video, when the player should stop playing the video.
   @param {string} [id] The video id. Optional if the id is provided as first positional argument, or if list is set.
@@ -12,9 +12,10 @@
   @param {bool} [loop=false] Whether to indefinitely repeat the video. Ignores the start and end arguments after the first play.
   @param {bool} [mute=false] Whether to mute the video. Always true when autoplay is true.
   @param {int} [start] The time, measured in seconds from the start of the video, when the player should start playing the video.
-  @param {string} [title] The title attribute of the iframe element. Defaults to "YouTube video".
-  @param {string} [width="100%"] The width of the video.
-  @param {string} [height="56.25%"] The height of the video.
+  @param {string} [title] The video's title. Shown in the caption under the video, and used as the title attribute of the iframe element. Without it, there is no caption, and the iframe title defaults to "YouTube video".
+  @param {string} [duration] The video's length as shown on YouTube, such as "4:58" or "1:02:15". Shown after the title in the caption, and spelled out for screen readers ("8 minutes 43 seconds"). Leave it out for a playlist.
+  @param {string} [width="100%"] The width of the video card, as a share of the column, such as "65%".
+  @param {string} [height] No longer used. Every video is 16:9 and its height follows from the width. Older embeds still pass it, and it's ignored.
 
   @returns {template.HTML}
 
@@ -22,6 +23,8 @@
 
   @example {{< youtube 0RKpf3rK57I
 >}}
+@example
+{{< youtube id="UYRoFbygk_Y" title="This Sh*t Don't Just Happen" duration="7:56" >}}
 @example
 {{< youtube id=0RKpf3rK57I loading=lazy start=30 >}}
 @example
@@ -45,7 +48,6 @@
     {{- $start := 0 }}
     {{- $title := "YouTube video" }}
     {{- $width := "100%" }}
-    {{- $height := "56.25%" }}
 
     {{- /* Get arguments. */}}
     {{- if in (slice "false" false 0) ($.Get "allowFullScreen") }}
@@ -77,24 +79,39 @@
     {{- $end := or ($.Get "end") $end }}
     {{- $loading := or ($.Get "loading") $loading }}
     {{- $start := or ($.Get "start") $start }}
+    {{- $caption := $.Get "title" }}
+    {{- $duration := $.Get "duration" }}
+
+    {{- /* Split the duration ("8:43" or "1:02:15") into hours, minutes, and seconds, so screen readers can hear "8 minutes 43 seconds" instead of a clock time. Leading zeros are trimmed before int, which would otherwise read "08" as octal. */}}
+    {{- $hrs := 0 }}
+    {{- $mins := 0 }}
+    {{- $secs := 0 }}
+    {{- with $duration }}
+      {{- $nums := slice }}
+      {{- range split . ":" }}
+        {{- $nums = $nums | append (int (strings.TrimLeft "0" (trim . " ") | default "0")) }}
+      {{- end }}
+      {{- if eq (len $nums) 3 }}
+        {{- $hrs = index $nums 0 }}
+        {{- $mins = index $nums 1 }}
+        {{- $secs = index $nums 2 }}
+      {{- else if eq (len $nums) 2 }}
+        {{- $mins = index $nums 0 }}
+        {{- $secs = index $nums 1 }}
+      {{- else }}
+        {{- errorf "The %q shortcode's duration must look like 8:43 or 1:02:15. See %s" $.Name $.Position }}
+      {{- end }}
+    {{- end }}
     {{- $title := or ($.Get "title") $title }}
     {{- $width := or ($.Get "width") $width }}
-    {{- $height := or ($.Get "height") $height }}
 
     {{- /* Determine host. */}}
     {{- $host := cond $pc.PrivacyEnhanced "www.youtube-nocookie.com" "www.youtube.com" }}
 
-    {{- /* Set styles. */}}
-    {{- $divStyle := printf "position: relative; width: %s; padding-bottom: %s; height: 0; overflow: hidden;" $width $height }}
-    {{- $iframeStyle := "position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" }}
-    {{- if $class }}
-      {{- $iframeStyle = "" }}
-    {{- end }}
-
-    {{- /* Set class or style of wrapping div element. */}}
-    {{- $divClassOrStyle := printf "style=%q" $divStyle }}
+    {{- /* The card's width is per embed, so it stays an inline style. Everything else is in assets/scss/video.scss. */}}
+    {{- $figureClassAndStyle := printf "class=%q style=%q" "al-video" (printf "width: %s;" $width) }}
     {{- with $class }}
-      {{- $divClassOrStyle = printf "class=%q" $class }}
+      {{- $figureClassAndStyle = printf "class=%q" (printf "al-video %s" .) }}
     {{- end }}
 
     {{- /* Define src attribute. */}}
@@ -130,30 +147,63 @@
       "loading" $loading
       "referrerpolicy" "strict-origin-when-cross-origin"
       "src" $src
-      "style" $iframeStyle
       "title" $title
     }}
 
     {{- /* Render. */}}
-    <div data-role="yt-embed" {{ $divClassOrStyle | safeHTMLAttr }}>
-      <iframe
-        {{- range $k, $v := $iframeAttributes }}
-          {{- if $v }}
-            {{- printf " %s=%q" $k $v | safeHTMLAttr }}
+    <figure {{ $figureClassAndStyle | safeHTMLAttr }}>
+      <div data-role="yt-embed">
+        <iframe
+          {{- range $k, $v := $iframeAttributes }}
+            {{- if $v }}
+              {{- printf " %s=%q" $k $v | safeHTMLAttr }}
+            {{- end }}
+          {{- end }}></iframe>
+      </div>
+      {{- with $caption }}
+        <figcaption>
+          <span class="al-video-eyebrow"
+            ><i class="bi bi-play-circle-fill" aria-hidden="true"></i>
+            {{ i18n "Video" }}</span
+          >
+          {{- . }}
+          {{- with $duration }}
+            {{- /* Sighted readers see "(8:43)". Screen readers skip it and hear the spelled-out length instead. */}}
+            <span class="al-video-duration"
+              ><span aria-hidden="true">({{ . }})</span
+              ><span class="visually-hidden"
+                >,
+                {{ with $hrs }}
+                  {{ . }}
+                  {{ if eq . 1 }}
+                    {{ i18n "hour" }}
+                  {{ else }}
+                    {{ i18n "hours" }}
+                  {{ end }}
+                {{ end }}
+                {{ with $mins }}
+                  {{ . }}
+                  {{ if eq . 1 }}
+                    {{ i18n "minute" }}
+                  {{ else }}
+                    {{ i18n "minutes" }}
+                  {{ end }}
+                {{ end }}
+                {{ with $secs }}
+                  {{ . }}
+                  {{ if eq . 1 }}
+                    {{ i18n "second" }}
+                  {{ else }}
+                    {{ i18n "seconds" }}
+                  {{ end }}
+                {{ end }}</span
+              ></span
+            >
           {{- end }}
-        {{- end }}></iframe>
-    </div>
+        </figcaption>
+      {{- end }}
+    </figure>
   {{- else }}
     {{- errorf "The %q shortcode requires an id or list argument. See %s" .Name .Position }}
   {{- end }}
 {{- end }}
-
-
-<style>
-  @media screen and (max-width: 991px) {
-    [data-role="yt-embed"] {
-      min-width: 90%;
-      padding-bottom: calc(90% * 9 / 16) !important;
-    }
-  }
-</style>
