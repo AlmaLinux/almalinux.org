@@ -78,9 +78,21 @@ border: 0px solid transparent;
 }
 
 button:focus, .btn:focus{
-  outline: none !important;
   box-shadow: none !important;
 }
+
+// Keyboard users need to see which button they are on. Never hide this outline.
+button:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid variables.$al-c-cta-blue !important;
+  outline-offset: 2px;
+}
+
+// Accordion buttons sit inside boxes that can cut off an outside outline, so draw it inside.
+.accordion-button:focus-visible {
+  outline-offset: -2px;
+}
+
 .custom-blog-page-section{
   margin: auto;
 }
@@ -99,10 +111,8 @@ button:focus, .btn:focus{
     z-index: 1030;
   }
 
-  // The global :focus reset above removes outlines, so put a visible one back for keyboard users.
-  a:focus-visible,
-  button:focus-visible,
-  .btn:focus-visible {
+  // Header links get the same outline as buttons (the button rule is above).
+  a:focus-visible {
     outline: 2px solid variables.$al-c-cta-blue !important;
     outline-offset: 2px;
   }
