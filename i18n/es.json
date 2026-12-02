@@ -1288,5 +1288,19 @@
     "The validation was sponsored by TuxCare, a founding AlmaLinux platinum sponsor. TuxCare covered the considerable cost and engineering effort, and makes the validated packages available to the community for non-commercial use.": "La validación fue patrocinada por TuxCare, un patrocinador fundador de AlmaLinux platino. TuxCare cubrió el considerable costo y esfuerzo de ingeniería, y pone los paquetes validados a disposición de la comunidad para uso no comercial.",
     "TuxCare": "TuxCare",
     "TuxCare, the founding sponsor of the AlmaLinux OS Project, provides tailored support to enhance the performance, security, and reliability of your AlmaLinux workloads.": "TuxCare, el patrocinador fundador del Proyecto AlmaLinux OS, proporciona apoyo personalizado para mejorar el rendimiento, la seguridad y la fiabilidad de sus cargas de trabajo en AlmaLinux.",
-    "For more information, see the AlmaLinux wiki:": "Ver la wiki AlmaLinux para más información :"
+    "For more information, see the AlmaLinux wiki:": "Ver la wiki AlmaLinux para más información :",
+    "Arches": "Arches",
+    "Compatible": "Compatible",
+    "Full release notes on the wiki": "Notas completas de la versión en la wiki",
+    "Kernel": "Kernel",
+    "Release highlights": "Aspectos destacados del lanzamiento",
+    "Released": "Liberado",
+    "What's new": "Lo nuevo",
+    "Video": "Vídeo",
+    "hour": "hora",
+    "hours": "horas",
+    "minute": "minuto",
+    "minutes": "minutos",
+    "second": "segundo",
+    "seconds": "segundos"
 }
