@@ -1302,5 +1302,6 @@
    "minute": "minute",
    "minutes": "minutes",
    "second": "second",
-   "seconds": "seconds"
+   "seconds": "seconds",
+   "Note": "Note"
 }

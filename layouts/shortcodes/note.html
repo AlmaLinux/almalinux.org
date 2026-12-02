@@ -1,0 +1,14 @@
+{{- /* Highlighted note in a blog post. Usage and params are documented in contributing-blog-posts.md and DESIGN.md. */ -}}
+{{- $title := .Get "title" -}}
+<aside
+  class="al-blog-note"
+  aria-label="{{ if $title }}
+    {{ $title }}
+  {{ else }}
+    {{ i18n "Note" }}
+  {{ end }}">
+  <div class="al-blog-note-eyebrow">
+    {{ if $title }}{{ $title }}{{ else }}{{ i18n "Note" }}{{ end }}
+  </div>
+  {{ .Page.RenderString (dict "display" "block") .Inner }}
+</aside>
