@@ -17,7 +17,7 @@ jobs:
     name: Publish to Cloudflare Pages
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Check for missing base language strings
         run: python3 find_missing_i18n_strings.py
@@ -40,7 +40,7 @@ jobs:
         run: python3 tools/generate_get_almalinux_yaml.py
 
       - name: Create Pull Request for i18n string changes
-        uses: peter-evans/create-pull-request@v5
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           add-paths: i18n/en.json
           title: Automagic i18n string updates
