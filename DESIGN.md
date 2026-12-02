@@ -1,6 +1,6 @@
 # AlmaLinux.org Design System
 
-Version 1.0 · Last updated 2026-11-23
+Version 1.0 · Last updated 2026-12-02
 
 Adopted by: Promo SIG 2026-09-24
 
@@ -383,6 +383,8 @@ For everything else, use Bootstrap's spacing utilities (`m-*`, `p-*`, `gap-*`, `
 - Maintain a logical heading hierarchy: one `<h1>` per page, no skipped levels.
 - Give each major page section a stable `id` so it can be linked to directly, both for deep links and for in-page navigation. Use short, lowercase, hyphenated anchors (for example `id="colors"`). Surface a small, always-visible anchor indicator beside the heading (a subtle `#` link, using the shared `.al-anchor` class in `_bundle-extras.scss`) so readers can see and copy the link.
 - Blog post bodies start at `H2`. The post title is the page's only `<h1>` (rendered by `layouts/blog/single.html`), so never add a second `<h1>` in the post body. See [contributing-blog-posts.md](contributing-blog-posts.md).
+- Keep keyboard focus visible: never remove the focus outline from a button or link. Buttons get a 2px CTA blue outline on `:focus-visible` (`main.scss`). CTA blue is only 2.05:1 on white, so a button on a light surface needs a darker outline.
+- Let visitors zoom: never add `user-scalable=no` or `maximum-scale` to the viewport tag in `layouts/partials/common/head.html`.
 - Respect `prefers-reduced-motion`: any animation (for example the homepage "Trusted by" marquee) must pause or disable itself for visitors who ask for reduced motion.
 
 ## 15. Forbidden patterns
@@ -457,3 +459,4 @@ The point is big, legible type: these slides are read from the back of a room, s
 - **(2026-11-04):** Replaced the single-row navbar with the site header from issue #1176 (`al-site-header`: top bar, main bar with four full-width menus, brand stripe, and the announcement strip). Download moved from green to `al-cta-blue`, the `.with-motd` modifier and `al-download-button` were removed, and the `--al-header-offset` property now drives anchor and table-of-contents offsets. Regrouped the footer to match the header's menus (`al-footer-*`), translated its headings, and gave the social links icons.
 - **(2026-11-21):** Restyled blog posts and the blog index for technical articles (960px column, roomier line spacing, Bootstrap heading sizes, Black Pearl code blocks and table headers, full-width header images), documented in [§11](#11-component-patterns). Fixed `$al-font-family-mono` so code renders in the system monospace font on macOS instead of Courier New.
 - **(2026-11-23):** Moved the shared "At a glance" fact box into `fact-box.scss` mixins (FIPS and Common Criteria now include them instead of each keeping a copy) and added the SBOM page at `/security/sbom/` (`al-page-sbom`), which no longer uses the blog styles.
+- **(2026-12-02):** Added keyboard focus and zoom rules to [§14](#14-accessibility), restored the focus outline on buttons and tabs, and allowed zooming on phones.
