@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="734" height="459" viewBox="0 0 734 459">
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="20%" r="90%">
+      <stop offset="0" stop-color="#123a63"/>
+      <stop offset="0.55" stop-color="#0b2a47"/>
+      <stop offset="1" stop-color="#082336"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"/><feOffset dy="10" result="b"/><feFlood flood-color="#000518" flood-opacity="0.55"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="inner" cx="50%" cy="55%" r="60%">
+      <stop offset="0" stop-color="#faf5f5"/>
+      <stop offset="0.45" stop-color="#24c2ff"/>
+      <stop offset="1" stop-color="#1e87f8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#24c2ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#24c2ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="734" height="459" fill="url(#bg)"/>
+  <rect width="734" height="459" fill="url(#grid)"/>
+
+  <!-- package (open isometric box) -->
+  <g filter="url(#shadow)">
+    <!-- back flaps, folded up and out -->
+    <polygon points="170,184 230,150 212,120 152,154" fill="#1e87f8"/>
+    <polygon points="230,150 290,184 308,154 248,120" fill="#2891ff"/>
+    <!-- inside of the box -->
+    <polygon points="230,150 290,184 230,218 170,184" fill="url(#inner)"/>
+    
+    <!-- outer faces -->
+    <polygon points="170,184 230,218 230,288 170,254" fill="#0069da"/>
+    <polygon points="290,184 230,218 230,288 290,254" fill="#004bbc"/>
+    <!-- front flaps, folded down and out -->
+    <polygon points="170,184 230,218 208,240 148,206" fill="#2891ff"/>
+    <polygon points="230,218 290,184 312,206 252,240" fill="#1e87f8"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="170,184 230,150 212,120 152,154"/>
+    <polygon points="230,150 290,184 308,154 248,120"/>
+    <polyline points="170,206 170,254 230,288 290,254 290,206"/>
+    <line x1="230" y1="240" x2="230" y2="288"/>
+    <polygon points="170,184 230,218 208,240 148,206"/>
+    <polygon points="230,218 290,184 312,206 252,240"/>
+  </g>
+
+  <!-- light shining up out of the box -->
+  <ellipse cx="232" cy="140" rx="90" ry="85" fill="url(#glow)"/>
+
+  <!-- components rising out of the box, each linked to its row in the document -->
+  <g fill="none" stroke="#24c2ff" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round">
+    <path d="M258 96 C 310 96, 320 150, 372 150"/>
+    <path d="M232 118 C 300 118, 310 196, 372 196"/>
+    <path d="M262 140 C 320 140, 310 242, 372 242"/>
+    <path d="M236 162 C 330 162, 300 288, 372 288"/>
+  </g>
+  <circle cx="258" cy="96" r="8" fill="#0069da" stroke="#faf5f5" stroke-width="2"/>
+  <circle cx="232" cy="118" r="8" fill="#86da2f" stroke="#faf5f5" stroke-width="2"/>
+  <circle cx="262" cy="140" r="8" fill="#ffcb12" stroke="#faf5f5" stroke-width="2"/>
+  <circle cx="236" cy="162" r="8" fill="#24c2ff" stroke="#faf5f5" stroke-width="2"/>
+
+  <!-- SBOM document -->
+  <g filter="url(#shadow)">
+    <path d="M372 92 H530 L566 128 V330 a12 12 0 0 1 -12 12 H384 a12 12 0 0 1 -12 -12 V104 a12 12 0 0 1 12 -12 Z" fill="#faf5f5"/>
+  </g>
+  <path d="M530 92 V116 a12 12 0 0 0 12 12 H566 Z" fill="#dcd7d7"/>
+  <rect x="394" y="110" width="84" height="12" rx="6" fill="#082336"/>
+
+  <g>
+    <circle cx="404" cy="150" r="7" fill="#0069da"/>
+    <rect x="420" y="144" width="78" height="12" rx="6" fill="#304b5e"/>
+    <rect x="508" y="144" width="36" height="12" rx="6" fill="#dcd7d7"/>
+
+    <circle cx="404" cy="196" r="7" fill="#86da2f"/>
+    <rect x="420" y="190" width="96" height="12" rx="6" fill="#304b5e"/>
+    <rect x="524" y="190" width="20" height="12" rx="6" fill="#dcd7d7"/>
+
+    <circle cx="404" cy="242" r="7" fill="#ffcb12"/>
+    <rect x="420" y="236" width="62" height="12" rx="6" fill="#304b5e"/>
+    <rect x="492" y="236" width="52" height="12" rx="6" fill="#dcd7d7"/>
+
+    <circle cx="404" cy="288" r="7" fill="#24c2ff"/>
+    <rect x="420" y="282" width="86" height="12" rx="6" fill="#304b5e"/>
+    <rect x="516" y="282" width="28" height="12" rx="6" fill="#dcd7d7"/>
+  </g>
+  <g stroke="#dcd7d7" stroke-width="1">
+    <line x1="394" y1="173" x2="544" y2="173"/>
+    <line x1="394" y1="219" x2="544" y2="219"/>
+    <line x1="394" y1="265" x2="544" y2="265"/>
+  </g>
+
+  <!-- format pill -->
+  <rect x="253" y="376" width="228" height="36" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.22"/>
+  <text x="367" y="399" text-anchor="middle" font-family="Menlo, monospace" font-size="13" letter-spacing="2" fill="#faf5f5">SPDX  ·  CYCLONEDX</text>
+</svg>

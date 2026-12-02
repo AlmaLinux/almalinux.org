@@ -1,0 +1,33 @@
+@use "fact-box";
+
+// SBOM page (/security/sbom/)
+// Scoped under .al-page-sbom. Reuses the foundation design system for bands
+// and titles, and the shared fact box from fact-box.scss.
+.al-page-sbom {
+  .al-sbom-hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+
+  .al-sbom-infobox {
+    @include fact-box.al-fact-box;
+  }
+
+  .al-sbom-infobox-title {
+    @include fact-box.al-fact-box-title;
+  }
+
+  .al-sbom-infobox-verify {
+    @include fact-box.al-fact-box-verify;
+  }
+
+  .al-sbom-facts {
+    @include fact-box.al-fact-box-facts;
+  }
+
+  .al-sbom-fact {
+    @include fact-box.al-fact-box-fact;
+  }
+}
