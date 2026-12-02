@@ -31,7 +31,7 @@ Like Codenotary, ATIX AG has been a sponsor member of the foundation since 2022.
 
 "We are proud to partner with AlmaLinux, as their platform provides an excellent basis for the operation of orcharhino," said Mark Hlawatschek, CIO & Founder of ATIX. "This collaboration ensures that orcharhino is ideally equipped to manage AlmaLinux systems efficiently."
 
-{{< youtube id="P9pO0fPGVeo" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="AlmaLinux Day Germany 2024 Keynote: The strength of the AlmaLinux Community" >}}
+{{< youtube id="P9pO0fPGVeo" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="AlmaLinux Day Germany 2024 Keynote: The strength of the AlmaLinux Community" duration="49:28" >}}
 
 ## StorPool Storage AD
 

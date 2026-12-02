@@ -17,7 +17,7 @@ As you may be aware, last year, [we launched a video series](/blog/2024-01-16-vi
 
 The first of these board member Q&A videos features [Jack Aboutboul](https://www.linkedin.com/in/jackaboutboul/). Jack may be a familiar face to you as he has been part of AlmaLinux since the very early days. In the video, he shares his history with Unix and Linux, his hopes for AlmaLinux, and why he's so passionate about building community. Learn a bit more about Jack by watching the video, or read the full transcript below!
 
-{{< youtube id="RR1-uHDZP_I" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Meet the board: Jack Aboutboul" >}}
+{{< youtube id="RR1-uHDZP_I" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Meet the board: Jack Aboutboul" duration="8:43" >}}
 
 ## Learn more
 

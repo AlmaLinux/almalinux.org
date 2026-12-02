@@ -13,7 +13,11 @@
   {{ with .Params.thankyou_youtube_url }}
     <div class="text-center mt-3">
       <a href="{{ . }}" class="btn px-3 al-cta-blue">
-        {{ i18n "See the recordings on Youtube" }}
+        {{ with $.Params.thankyou_youtube_cta }}
+          {{ i18n . | default . }}
+        {{ else }}
+          {{ i18n "See the recordings on Youtube" }}
+        {{ end }}
       </a>
     </div>
   {{ end }}

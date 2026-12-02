@@ -1054,8 +1054,6 @@
    "Get AlmaLinux Vagrant boxes": "Get AlmaLinux Vagrant boxes",
    "To use them by name, set the VAGRANT_SERVER_URL environment variable to ": "To use them by name, set the VAGRANT_SERVER_URL environment variable to ",
    "You can get AlmaLinux OS Vagrant boxes from the AlmaLinux Vagrant box catalog at the link provided: ": "You can get AlmaLinux OS Vagrant boxes from the AlmaLinux Vagrant box catalog at the link provided: ",
-   "Find us at SC26": "Find us at SC26",
-   "Nov 16 to 19, booth #1704": "Nov 16 to 19, booth #1704",
    "Add the Creative Installer": "Add the Creative Installer",
    "AlmaLinux for Media and Entertainment": "AlmaLinux for Media and Entertainment",
    "Join the M&E SIG": "Join the M&E SIG",
@@ -1241,10 +1239,6 @@
    "HPC & AI SIG wiki page": "HPC & AI SIG wiki page",
    "Install NVIDIA drivers and CUDA": "Install NVIDIA drivers and CUDA",
    "Running AlmaLinux at your site, or building HPC systems on it? Support the project as a member of the AlmaLinux OS Foundation.": "Running AlmaLinux at your site, or building HPC systems on it? Support the project as a member of the AlmaLinux OS Foundation.",
-   "See our SC26 plans": "See our SC26 plans",
-   "Come say hi at booth #1704, or catch benny's talk on Tuesday, November 17.": "Come say hi at booth #1704, or catch benny's talk on Tuesday, November 17.",
-   "Coming to SC26 in Chicago?": "Coming to SC26 in Chicago?",
-   "Jonathan Wright giving two thumbs up behind the AlmaLinux booth table at SC": "Jonathan Wright giving two thumbs up behind the AlmaLinux booth table at SC",
    "AlmaLinux 10.1 and later support Btrfs, so EL10 systems running Btrfs, including Oracle Linux, can switch without changing filesystems.": "AlmaLinux 10.1 and later support Btrfs, so EL10 systems running Btrfs, including Oracle Linux, can switch without changing filesystems.",
    "AlmaLinux 10 adds a few things on top of RHEL compatibility: an x86_64_v2 build for older hardware that RHEL 10 drops, and Btrfs support, including booting from a Btrfs volume. It runs on x86_64, aarch64, ppc64le, and s390x.": "AlmaLinux 10 adds a few things on top of RHEL compatibility: an x86_64_v2 build for older hardware that RHEL 10 drops, and Btrfs support, including booting from a Btrfs volume. It runs on x86_64, aarch64, ppc64le, and s390x.",
    "AlmaLinux is free for anyone to download and run, on one workstation or a thousand compute nodes, with no subscription manager or license tracking. It's just as free and easy to get involved: the project is governed by its members, roadmap discussions happen in public, and HPC users are welcome to help shape them.": "AlmaLinux is free for anyone to download and run, on one workstation or a thousand compute nodes, with no subscription manager or license tracking. It's just as free and easy to get involved: the project is governed by its members, roadmap discussions happen in public, and HPC users are welcome to help shape them.",
@@ -1319,5 +1313,12 @@
    "Packages built on the AlmaLinux Build System, plus installer ISOs": "Packages built on the AlmaLinux Build System, plus installer ISOs",
    "The AlmaLinux Build System keeps a record of the packages it builds in immudb, an open-source database whose records can't be changed after they're written. That gives you a verifiable trail from the source code to the package you install.": "The AlmaLinux Build System keeps a record of the packages it builds in immudb, an open-source database whose records can't be changed after they're written. That gives you a verifiable trail from the source code to the package you install.",
    "When a vulnerability makes the news, the first question is whether you're affected. With SBOMs for AlmaLinux packages, your team can answer that from data instead of checking systems one at a time.": "When a vulnerability makes the news, the first question is whether you're affected. With SBOMs for AlmaLinux packages, your team can answer that from data instead of checking systems one at a time.",
-   "Yes, AlmaLinux OS has SBOM support. Packages built on the AlmaLinux Build System have a Software Bill of Materials, and you can generate one for an installer ISO too. They're free, and you don't need a subscription.": "Yes, AlmaLinux OS has SBOM support. Packages built on the AlmaLinux Build System have a Software Bill of Materials, and you can generate one for an installer ISO too. They're free, and you don't need a subscription."
+   "Yes, AlmaLinux OS has SBOM support. Packages built on the AlmaLinux Build System have a Software Bill of Materials, and you can generate one for an installer ISO too. They're free, and you don't need a subscription.": "Yes, AlmaLinux OS has SBOM support. Packages built on the AlmaLinux Build System have a Software Bill of Materials, and you can generate one for an installer ISO too. They're free, and you don't need a subscription.",
+   "Video": "Video",
+   "hour": "hour",
+   "hours": "hours",
+   "minute": "minute",
+   "minutes": "minutes",
+   "second": "second",
+   "seconds": "seconds"
 }

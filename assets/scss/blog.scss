@@ -254,6 +254,40 @@ $al-blog-line: rgba(variables.$al-c-soft-peach-lighter, 0.14);
 }
 }
 
+// Photos side by side in a row (e.g. event recaps). Each figure grows in
+// proportion to a landscape photo's shape, so a row of landscape photos
+// shares the width evenly. Add al-blog-figure-tall to a portrait (3:4)
+// photo so it lines up at the same height as a 4:3 photo beside it.
+// Stacks on phones.
+.al-page-blog-post .al-wysiwyg {
+  .al-blog-figure-row {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+
+    figure {
+      flex: 4 1 0;
+      min-width: 0;
+      margin: 0;
+    }
+
+    figure.al-blog-figure-tall {
+      flex: 2.25 1 0;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 575.98px) {
+      flex-direction: column;
+    }
+  }
+}
+
 // Portrait floated beside a bio (e.g. new board member introductions).
 // Stacks above the text on narrow screens. Scoped under .al-wysiwyg so it
 // outranks the `all: revert` resets in main.scss.

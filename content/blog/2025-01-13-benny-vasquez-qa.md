@@ -17,7 +17,7 @@ In 2023, we launched a series in which we have community members answer common q
 
 For our latest board member Q&A video, [Noam Alum](https://www.linkedin.com/in/noam-alum/?originalSubdomain=il) interviewed me, benny Vasquez. We talked about how I got started with Linux, my hopes for AlmaLinux, and some other fun things. Learn a bit more about me and my background by watching the video, or check out the transcript below!
 
-{{< youtube id="SFHTc4V2n_I" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Meet the board: benny Vasquez" >}}
+{{< youtube id="SFHTc4V2n_I" width="65%" height="36%" autoplay="false" controls="true" mute="false" title="Meet the board: benny Vasquez" duration="8:02" >}}
 
 ## Learn more
 

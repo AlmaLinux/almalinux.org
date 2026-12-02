@@ -26,7 +26,7 @@ language: english with translations to Japanese
 
 We kicked off the day with me presenting a bit about how AlmaLinux got started and what we’ve been up to since then, to make sure that everyone attending had the same base understanding to start with.
 
-{{< youtube id="Hxwhw6Q6ITc" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="AlmaLinux: Built to Last" >}}
+{{< youtube id="Hxwhw6Q6ITc" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="AlmaLinux: Built to Last" duration="22:23" >}}
 
 ### The Real Backstory of the Enterprise Linux Community
 
@@ -35,7 +35,7 @@ language: english with translations to Japanese
 
 Igor Seletskiy followed me and took us through the history of enterprise linux starting all the way back in 1993, and discussed the love that he has for the enterprise linux ecosystem.
 
-{{< youtube id="hii46o6Vnw0" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="ALDT: The Real Backstory of the Enterprise Linux Community" >}}
+{{< youtube id="hii46o6Vnw0" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="ALDT: The Real Backstory of the Enterprise Linux Community" duration="43:45" >}}
 
 ### AlmaLinux Community Activities in Japan
 
@@ -44,7 +44,7 @@ language: Japanese
 
 Yohei Suzuki wrapped up our keynotes by sharing the efforts that he and our partners at Cybertrust have been helping us with in Japan.
 
-{{< youtube id="W7wfkk4rGMw" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="AlmaLinux Community Activities in Japan" >}}
+{{< youtube id="W7wfkk4rGMw" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="AlmaLinux Community Activities in Japan" duration="35:53" >}}
 
 ### Building AlmaLinux OS
 
@@ -53,7 +53,7 @@ language: english with translations to Japanese
 
 Andrew Lukushko kicked off one of our technical tracks discussing how we go about building AlmaLinux OS in detail. He covered everything from how we decide where to get our code, to how we build our images.
 
-{{< youtube id="GVIt_7kpUiw" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="Building AlmaLinux OS" >}}
+{{< youtube id="GVIt_7kpUiw" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="Building AlmaLinux OS" duration="50:18" >}}
 
 ### The Evolution of SBOMs in AlmaLinux
 
@@ -62,7 +62,7 @@ language: Japanese
 
 Matthias Kruk has been working on our SBOM support for quite a while, and he covered a lot of the history and where the community might take the implementation next.
 
-{{< youtube id="RJRKqY64xCo" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="The Evolution of SBOMs in AlmaLinux" >}}
+{{< youtube id="RJRKqY64xCo" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="The Evolution of SBOMs in AlmaLinux" duration="40:22" >}}
 
 ### The Forefront of AlmaLinux on ARM: AlmaLinux 9 on the HPE ProLiant RL300 Gen11 Server
 
@@ -70,7 +70,7 @@ Matthias Kruk has been working on our SBOM support for quite a while, and he cov
 
 Masazumi Koga presents for us the use of AlmaLinux on an HPE server, and showcases the ease with which he is able to install and configure AlmaLinux for the use case.
 
-{{< youtube id="AcOl-AdyRoM" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="The Forefront of AlmaLinux on ARM: AlmaLinux 9 on the HPE ProLiant RL300 Gen11 Server" >}}
+{{< youtube id="AcOl-AdyRoM" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="The Forefront of AlmaLinux on ARM: AlmaLinux 9 on the HPE ProLiant RL300 Gen11 Server" duration="40:18" >}}
 
 ### Seamless Migration: Transitioning from CentOS 7 to AlmaLinux
 
@@ -79,7 +79,7 @@ language: Japanese
 
 Kimiyoshi Ohno's presentation takes us through the entire process of moving to AlmaLinux, including a discussion of why you should choose AlmaLinux and case studies of the transition.
 
-{{< youtube id="AEA8losuKsA" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="Seamless Migration: Transitioning from CentOS 7 to AlmaLinux with Optimal Solutions" >}}
+{{< youtube id="AEA8losuKsA" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="Seamless Migration: Transitioning from CentOS 7 to AlmaLinux with Optimal Solutions" duration="31:57" >}}
 
 ## Up Next: AlmaLinux Day: Germany
 
@@ -97,7 +97,7 @@ In case you aren't already familiar with CloudFest, this is their description:
 
 > The world’s largest cloud industry event is ready to once again take over a spectacular European amusement park to facilitate new partnerships, deep knowledge sharing, and the best parties the industry has ever seen. We do this because we love technology, we love people, and we’re excited for the possibilities that emerge when brilliant human beings connect.
 
-{{< youtube id="8D04ftA6o0U" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="CloudFest 2024 Teaser" >}}
+{{< youtube id="8D04ftA6o0U" width="45%" height="25%" autoplay="false" controls="true" mute="false" title="CloudFest 2024 Teaser" duration="1:21" >}}
 
 ## Even more events this year!
 
