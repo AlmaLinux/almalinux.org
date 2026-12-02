@@ -449,6 +449,30 @@ $al-blog-line: rgba(variables.$al-c-soft-peach-lighter, 0.14);
   aside.al-release-highlights ~ table:not(.al-table-card) {
     clear: both;
   }
+
+  // Highlighted note (shortcode note). Full width, for a note about the post in a different voice from the post itself.
+  aside.al-blog-note {
+    margin: 0 0 2rem;
+    padding: 1rem 1.25rem;
+    background: variables.$al-c-black-pearl;
+    border: 1px solid variables.$al-c-black-pearl-light;
+    border-radius: 10px;
+    font-style: italic;
+
+    .al-blog-note-eyebrow {
+      font-style: normal;
+      margin-bottom: 0.5rem;
+      font-family: variables.$al-font-family-accent;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: variables.$al-c-brand-secondary;
+    }
+
+    > :last-child {
+      margin-bottom: 0;
+    }
+  }
 }
 
 // Article body (blog posts)

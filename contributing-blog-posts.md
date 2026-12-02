@@ -137,6 +137,16 @@ header:
   </div>
   ```
 
+- To make a note stand out (for example, a note from benny Vasquez on a sponsor's post), put it in a `note` block. It shows as a dark box across the full width of the post, with the text in italics automatically. `title` is the label at the top of the box, and it says "Note" if you leave it out. Keep the blank lines around the text, or Prettier can break the block:
+
+  ```
+  {{< note title="A note from benny Vasquez" >}}
+
+  Your text here, with normal Markdown links.
+
+  {{< /note >}}
+  ```
+
 - Before submitting your PR, please test that your content loads correctly by building the site locally with the command `npx hugo server`
 - Adding YouTube embeds:\
   To embed YouTube videos we suggest you use the [YouTube shortcode](https://gohugo.io/content-management/shortcodes/#youtube) supplied by Hugo and modified by our contributors to include height and width customization with better mobile support, here is an overview of how to use it:
