@@ -34,7 +34,7 @@ Any of the information we collect from you may be used in one of the following w
 
 ## How do we protect your information?
 
-We implement a variety of security measures to maintain the safety of your personal information when you place an order or enter, submit, or access your personal information. We offer the use of a secure server. All supplied sensitive information is transmitted via Transport Layer Security (TLS) technology to and then stored into our database to be only accessed by those authorized with special access rights to our systems, and are required to keep the information confidential. Credit card information is transmitted directly to the payment processor and is not stored on our servers. If you have any questions about the security of your personal information, you can contact us at [email protected]
+We implement a variety of security measures to maintain the safety of your personal information when you place an order or enter, submit, or access your personal information. We offer the use of a secure server. All supplied sensitive information is transmitted via Transport Layer Security (TLS) technology to and then stored into our database to be only accessed by those authorized with special access rights to our systems, and are required to keep the information confidential. Credit card information is transmitted directly to the payment processor and is not stored on our servers. If you have any questions about the security of your personal information, you can contact us at [privacy@almalinux.org](mailto:privacy@almalinux.org).
 
 ## Cookies or other tracking technologies?
 
@@ -111,4 +111,4 @@ If there are any questions regarding this Privacy Policy, the practices of this 
 
 ## Almalinux OS Foundation
 
-15068 Blue Bay Cir Fort Myers, FL 33913 (privacy@almalinux.org)
+20791 Three Oaks Pkwy, #980, Estero, FL 33929 (privacy@almalinux.org)
