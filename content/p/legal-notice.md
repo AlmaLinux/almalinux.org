@@ -17,6 +17,14 @@ AlmaLinux OS software in source code and binary code form are publicly available
 
 [Terms of Service](/p/terms-of-service/)
 
+## Privacy and data protection
+
+For questions about your personal data, or to exercise your rights under the GDPR (the EU General Data Protection Regulation) or similar laws, email [privacy@almalinux.org](mailto:privacy@almalinux.org). See our [Privacy Policy](/p/privacy-policy/) for details.
+
+## Copyright and DMCA notices
+
+To report material on an AlmaLinux OS Foundation website or service that you believe infringes your copyright, including notices under the Digital Millennium Copyright Act (DMCA), email [dmca@almalinux.org](mailto:dmca@almalinux.org).
+
 ## Disclaimers
 
 All other trademarks throughout the AlmaLinux OS Foundation website are the property of their respective owners
