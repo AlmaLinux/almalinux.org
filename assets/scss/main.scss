@@ -902,8 +902,11 @@ a{
   background: rgba(255, 203, 18, 0.1);
 }
 
+// Sticky on the nav, not the inner box. The nav's containing block is its
+// <aside>, which the flex row stretches to full height, so the nav has room to
+// travel. Its height cap is in .al-page-toc #TableOfContents above.
 @media (min-width: 992px) {
-  .al-page-toc-inner {
+  .al-page-toc {
     position: sticky;
     top: calc(var(--al-header-offset) + 1rem);
   }
