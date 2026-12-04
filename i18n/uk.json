@@ -1273,5 +1273,12 @@
     "minute": "хвилина",
     "minutes": "хвилин",
     "second": "секунда",
-    "seconds": "секунд"
+    "seconds": "секунд",
+    "AlmaLinux SBOMs use the SPDX and CycloneDX standards, so they work with security and compliance tools that read those formats.": "SBOM-файли AlmaLinux відповідають стандартам SPDX та CycloneDX, тому вони сумісні з інструментами безпеки та забезпечення відповідності вимогам, які підтримують ці формати.",
+    "AlmaLinux's SBOM work is a community effort.": "Робота над SBOM у проєкті AlmaLinux — це спільні зусилля спільноти.",
+    "An SBOM is a list of everything inside a piece of software: each component, its version, its license, and where it came from.": "SBOM — це перелік усіх елементів, що входять до складу програмного забезпечення: кожного компонента, його версії, ліцензії та джерела походження.",
+    "Become a sponsor member": "Станьте спонсорським членом",
+    "Build records": "Записи про збірки",
+    "Codenotary has been a big part of it. Our build records live in immudb, Codenotary's open-source database, and Codenotary continues to support this work as a sponsor member of the AlmaLinux OS Foundation.": "Компанія Codenotary відіграла в цьому значну роль. Наші записи про збірки зберігаються в immudb — базі даних із відкритим вихідним кодом від Codenotary, — і Codenotary продовжує підтримувати цю діяльність як спонсор-учасник фонду AlmaLinux OS Foundation.",
+    "Companies can also support this work as a sponsor member of the AlmaLinux OS Foundation.": "Компанії також можуть підтримати цю діяльність, ставши спонсорським членом Фонду операційної системи AlmaLinux."
 }
