@@ -1,44 +1,23 @@
------BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA256
-
-Hash: SHA256
-
 # This file provides security vulnerability reporting information for the AlmaLinux OS project.
 # Please follow the criteria below to ensure your report reaches the correct team.
 Preferred-Languages: en
+Canonical: https://almalinux.org/.well-known/security.txt
 
-# Use this contact for vulnerabilities that require coordinated disclosure, no matter in which part of the project they are found. 
-Contact: security@almalinux.org
+# Use this contact for vulnerabilities that require coordinated disclosure, no matter in which part of the project they are found.
+# This includes our infrastructure, such as the build system, package signing, mirrors, and the website.
+Contact: mailto:security@almalinux.org
 
 # Use this contact if the issue is directly related to the AlmaLinux operating system itself but does not require coordinated disclosure.
 Contact: https://bugs.almalinux.org
 
-# For any other flaws, please report them in the repository that is associated with the part of the project in question.
+# For non-security bugs in any other part of the project, please report them in the repository associated with that part of the project.
+# If you're not sure whether something needs coordinated disclosure, email security@almalinux.org first.
 
 # Before submitting a report, please read our vulnerability disclosure policy.
 # This will help you understand the process and ensure your report is handled appropriately.
 Policy: https://almalinux.org/p/vulnerability-disclosure-policy/
 
-
 Encryption: https://almalinux.org/files/security-pgp-key.txt
-Expires: 2030-03-21T15:42:25.000Z
+Expires: 2027-12-01T00:00:00.000Z
 
-
-# Important: Do not send sensitive data or vulnerability reports publicly.
------BEGIN PGP SIGNATURE-----
-
-iQJLBAEBCAA1FiEEMzeTSBdPlE436uygEatxH6m0ZhIFAmg5/8wXHHNlY3VyaXR5
-QGFsbWFsaW51eC5vcmcACgkQEatxH6m0ZhIG7hAAr3JUitjQQT2l4OvdX/aMzLv+
-kOhzgUp0ezn1rty93YhrEFIIlQ3kGKToH+0mxDA+tkrhdviDuD35HJFqqf3us+HB
-PdwS0HCSa6CsDmcT1Tg7gVDQZnTRY0KqbV3iM5GcqgDBtNPSO4d7EAb4RRWiHAd+
-nj+ZYj1CEe1kcWsVIr9vF1B6xYTthW72ZKEJ6s3+k90QZGF14s4lBMLhYkcq5guW
-uZSz8HxbryqAHij89FhPmS2G03EHbe3VXK+OZn7g7yKormyRYliblU7rK1zNEUdT
-YtSd5v8IHB+CeLt7A0fjCS1FKYGsYkxxYMnErUuYmFq9w5RGp8anDsjV9UJPIOaA
-pnRKUTdNB0kE0JV5CElWf21TSJ5ezO8wL1q5vgO9nSSZMgBeGhzDYa5rIbE+3ozw
-yF5EiRv6ckz4YgGnaVUlqUc/abJRVzDxgYAAmx+ZaPO3Orm3cQhefQl5pWig1+qP
-vpOjt+66GQFR8HiV4DOxv1uhBTLtKN1oCaxxodqe1TKuwAtqWkliiq7iBAW+c8E/
-MgUW8g/nObhxyQwl5oF2vPW4miqh6eOvZcO2kWzGoi3o13X37bNkJ2TQ5GPOSsC3
-kAFqjeYsHsGFdfVEa44dAwd8qJ93Fdosc8W2G36AO47bhWO1AEdz5/2qlurlVYHR
-wRtI4DNjffL+zAvOsCY=
-=R6Q5
------END PGP SIGNATURE-----
+# Important: Do not send sensitive data or vulnerability reports publicly, and keep details private until we've confirmed the fix is deployed.
