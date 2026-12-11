@@ -204,12 +204,7 @@
 
 // Tab button styling (alternative to accordion)
 .tab-button.active {
-  outline: none !important;
   box-shadow: inset 0 0.1875rem #ff4649 !important;
-}
-
-.tab-button:focus {
-  outline: none !important;
 }
 
 .al-page-index .al-index-faq .tab-button {
