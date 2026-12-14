@@ -94,9 +94,9 @@ versions:
           sha256: 326a810bd40a8646537997f7d52544e7781b75d92ddeb572d58776284a118f52
       cloud:
         genericCloud:
-          sha256: f7c1983aeea2e9d53d086b4e89bdfac9359d95d780cf0d753893574e2800aca5
+          sha256: 0aa54540a3f0fee2bb443ffd6b8836ccd21a7a9c814416537254921c08f5c648
         openNebula:
-          sha256: b745ae31e332376979d227caebbc7581cf1c3c1bcffff909896d8d2e542e553d
+          sha256: 9f3a02d44facd6ec7d4d6eef5f4250da7f201a62e8abfd6e00de263092f7abcd
     x86_64_v2:
       iso:
         boot:
@@ -110,9 +110,9 @@ versions:
           sha256: 5fb05fd381ce8f29a071fd72b095bdd026dc4ef0a4ec123dc10d976a2c3bec6f
       cloud:
         genericCloud:
-          sha256: ca66f23625652dc57981caddc8676c02a6a349cc0748c9a7204757c7a79aa168
+          sha256: b090dcca129e9868beac520263a675fd09bd8cafc2be43feae7c6e0e3dd493d4
         openNebula:
-          sha256: f86cdd824292555b2096e91d585b041a4ef9f8bc41e2149d8868b0c30aaed3a5
+          sha256: 15209801316ed65a7f610e0b20b9372c96d727ef78df7afa6fcd40ca08c59f6a
     aarch64:
       iso:
         boot:
@@ -126,9 +126,9 @@ versions:
           sha256: d232289a8372a2d8402f203b141637f9d75d3b2fab5c0131d4cec22da6409edc
       cloud:
         genericCloud:
-          sha256: f27db6d89c77f813263d44a53015dbb8a687e9a5a0acba383cd7cad26a471fba
+          sha256: 301c82835486a3ef1b229eb668704f1b13fcccf7a22372b32718a46ddb57a90c
         openNebula:
-          sha256: 3fb2e9a066a049baf6c1377c1009478dfca6156dff2752fa4602b9376bf58a63
+          sha256: 1600278560f748317dc97d8320a84d99f622fac92061005a9c3b1a9dd00bd56a
     s390x:
       iso:
         boot:
@@ -142,7 +142,7 @@ versions:
           sha256: 1cc0613b92acc4b9c8dfd13fc8b162a8b72609e9f4365e21c58d1dd8593df6cb
       cloud:
         genericCloud:
-          sha256: ec9240354c2cf8fc49e73062683a7c370c5afa16529884b4f3ffe268b448adc7
+          sha256: 2ff8cda122da6c93ff084c1e60c7034708b2f1ce8550875cdceed511e87d05d1
     ppc64le:
       iso:
         boot:
