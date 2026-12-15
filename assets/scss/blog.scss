@@ -660,3 +660,12 @@ $al-blog-line: rgba(variables.$al-c-soft-peach-lighter, 0.14);
     }
   }
 }
+
+// Newsletter issues: center an image that sits in its own paragraph. Images
+// keep their own size and only shrink when the column is narrower.
+.al-page-newsletter .al-article-content.al-wysiwyg p > img:only-child {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
