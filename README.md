@@ -179,7 +179,9 @@ Your newsletter content here in Markdown.
 
 Use sentence case for headings in new issues (for example, `## Quick notes` and `## New on the AlmaLinux blog`). Older issues use Title Case and can stay as they are.
 
-To embed a YouTube video, use `{{< youtube id="<video id>" title="<video title>" >}}`. To embed a playlist, use `{{< youtube list="<playlist id>" title="<playlist title>" >}}`. The title is read by screen readers, so always include it.
+To embed a YouTube video, use `{{< youtube id="<video id>" width="50%" title="<video title>" duration="<length, such as 4:58>" >}}`. To embed a playlist, use `{{< youtube list="<playlist id>" width="50%" title="<playlist title>" >}}`, with no duration. Always include the title, and the duration for a single video. [contributing-blog-posts.md](contributing-blog-posts.md) explains why, along with the other options. Embeds are centered.
+
+To add an image to the body, put it in `static/newsletter-images/` and use `![Short description](/newsletter-images/<file name>)` in a paragraph of its own. It's centered automatically.
 
 ### Step 2: Add a header image
 
