@@ -696,13 +696,10 @@
    "on chat.almalinux.org. A few examples of patches we have shipped or provided for testing:": "on chat.almalinux.org. A few examples of patches we have shipped or provided for testing:",
    "regreSSHion (CVE-2024-6387)": "regreSSHion (CVE-2024-6387)",
    "vulnerability disclosure policy": "vulnerability disclosure policy",
-   "Anything that is not the operating system itself, such as ELevate or this website: open an issue on that project's repository.": "Anything that is not the operating system itself, such as ELevate or this website: open an issue on that project's repository.",
    "Current": "Current",
    "Direct reports": "Direct reports",
    "How we handle an issue reported directly to us depends on what it affects. We aim to acknowledge reports within 2 to 3 days.": "How we handle an issue reported directly to us depends on what it affects. We aim to acknowledge reports within 2 to 3 days.",
    "If a direct report is really an upstream issue, we point you to report it upstream so it is fixed at the source for everyone. Critical issues reported to the linux-distros mailing list are patched on the date of disclosure. See our": "If a direct report is really an upstream issue, we point you to report it upstream so it is fixed at the source for everyone. Critical issues reported to the linux-distros mailing list are patched on the date of disclosure. See our",
-   "OS issues that do not need coordination: file them at bugs.almalinux.org.": "OS issues that do not need coordination: file them at bugs.almalinux.org.",
-   "OS issues that need coordinated disclosure: email security@almalinux.org so we can coordinate a responsible patch and release.": "OS issues that need coordinated disclosure: email security@almalinux.org so we can coordinate a responsible patch and release.",
    "Patching ahead of upstream": "Patching ahead of upstream",
    "Patching from upstream": "Patching from upstream",
    "The volume of disclosed vulnerabilities keeps rising, and AI-assisted research, proof-of-concept creation, and public disclosure are accelerating it further. No distribution can promise to fix every vulnerability on every timeline. What we can offer is a clear, consistent process for how we handle them.": "The volume of disclosed vulnerabilities keeps rising, and AI-assisted research, proof-of-concept creation, and public disclosure are accelerating it further. No distribution can promise to fix every vulnerability on every timeline. What we can offer is a clear, consistent process for how we handle them.",
@@ -1321,5 +1318,8 @@
    "minutes": "minutes",
    "second": "second",
    "seconds": "seconds",
-   "Note": "Note"
+   "Note": "Note",
+   "Non-security bugs in other parts of the project, such as ELevate or this website: open an issue on that project's repository.": "Non-security bugs in other parts of the project, such as ELevate or this website: open an issue on that project's repository.",
+   "OS bugs that do not need coordination: file them at bugs.almalinux.org.": "OS bugs that do not need coordination: file them at bugs.almalinux.org.",
+   "Security issues that need coordinated disclosure, in any part of the project (including the build system, package signing, mirrors, and this website): email security@almalinux.org so we can coordinate a responsible patch and release.": "Security issues that need coordinated disclosure, in any part of the project (including the build system, package signing, mirrors, and this website): email security@almalinux.org so we can coordinate a responsible patch and release."
 }
