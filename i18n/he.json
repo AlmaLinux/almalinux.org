@@ -305,7 +305,7 @@
     "Upgrade CentOS 7 to AlmaLinux 8 While Keeping SingularityCE Updated ": "תשדרג מCentOS 7 לAlmaLinux 8 בזמן שתשמור על ייחודיות מעודכנת! ",
     "How to migrate CentOS to AlmaLinux and avoid downtime in your data center": "כיצד להעביר CentOS ל-AlmaLinux ולהימנע מזמן השבתה במרכז הנתונים שלך",
     "ELevating CentOS 7 to AlmaLinux 9": "העלאת CentOS 7 ל-AlmaLinux 9",
-    "ELevating CentOS 6 to CentOS 7": "העלאת CentOS 6 ל-AlmaLinux 7",
+    "ELevating CentOS 6 to CentOS 7": "העלאת CentOS 6 ל-CentOS 7",
     "ELevating in an Airgapped or Offline environment": "ELeating בסביבה Air Gapped או Offline",
     "Subscribe to our newsletter mailing list and never miss out on the latest in AlmaLinux OS news, and sign up for any other updates on lists.almalinux.org!": "הירשם לרשימת התפוצה של הניוזלטר שלנו ולעולם אל תפספס את החדשות האחרונות בחדשות AlmaLinux OS, והירשם לכל עדכונים אחרים ב-lists.almalinux.org!",
     "AlmaLinux Newsletter Signup": "הרשמה לניוזלטר AlmaLinux",
@@ -1244,5 +1244,6 @@
     "Benefits specifically for our community": "יתרונות במיוחד עבור הקהילה שלנו",
     "AlmaLinux OS 10.3 and 9.9": "AlmaLinux OS 10.3 ו-9.9",
     "AlmaLinux Day: Tokyo 2027": "AlmaLinux Day: Tokyo 2027",
-    "Upcoming events": "אירועים קרובים"
+    "Upcoming events": "אירועים קרובים",
+    "TuxCare": "TuxCare"
 }
