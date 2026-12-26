@@ -43,7 +43,7 @@
     "Commercial Support": "Комерцијална подршка",
     "Stay updated!": "Буди у току!",
     "Who is AlmaLinux OS for?": "За кога је AlmaLinux?",
-    "Why did we call it AlmaLinux OS?": "Зашто се зове AlmaLInux OS?",
+    "Why did we call it AlmaLinux OS?": "Зашто се зове AlmaLinux OS?",
     "What motivated us?": "Шта нас је мотивисало?",
     "I want to convert from CentOS to AlmaLinux OS. How do I do it?": "Желим да пређем са CentOS на AlmaLinux OS. Како то да урадим?",
     "ELevate.": "ELevate.",
@@ -1244,5 +1244,6 @@
     "AlmaLinux Day: Tokyo 2027": "AlmaLinux Day: Tokyo 2027",
     "AlmaLinux OS 10.3 and 9.9": "AlmaLinux OS 10.3 и 9.9",
     "Benefits specifically for our community": "Погодности посебно за нашу заједницу",
-    "Upcoming events": "Долазећи догађаји"
+    "Upcoming events": "Долазећи догађаји",
+    "TuxCare": "TuxCare"
 }

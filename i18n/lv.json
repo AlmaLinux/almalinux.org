@@ -205,7 +205,7 @@
     "AlmaLinux WSL Wiki Page": "AlmaLinux WSL Wiki lapa",
     "Windows Subsystem for Linux (WSL) is designed as an integration between Windows and Linux. You can run the AlmaLinux terminal environment on a Windows machine.": "Windows Subsystem for Linux (WSL) ir izstrādāts kā integrācija starp Windows un Linux. Jūs varat palaist AlmaLinux termināļa vidi operētājsistēmā Windows.",
     "AlmaLinux Raspberry Pi Wiki Page": "AlmaLinux Raspberry Pi Wiki lapa",
-    "AlmaLinux SBOM User Guide": "Alma SBOM lietotāja ceļvedis",
+    "AlmaLinux SBOM User Guide": "AlmaLinux SBOM lietotāja ceļvedis",
     "Azure Marketplace": "Azure Marketplace",
     "Supported AlmaLinux OS versions:": "Atbalstītās AlmaLinux OS versijas:",
     "geo-located mirrors": "ģeogrāfiski izvietotajiem spoguļiem",
@@ -1244,5 +1244,6 @@
     "AlmaLinux OS 10.3 and 9.9": "AlmaLinux OS 10.3 un 9.9",
     "Benefits specifically for our community": "Ieguvumi, kas īpaši paredzēti mūsu kopienai",
     "AlmaLinux Day: Tokyo 2027": "AlmaLinux Day: Tokyo 2027",
-    "Upcoming events": "Gaidāmie pasākumi"
+    "Upcoming events": "Gaidāmie pasākumi",
+    "TuxCare": "TuxCare"
 }

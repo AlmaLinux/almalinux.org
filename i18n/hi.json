@@ -118,5 +118,19 @@
     "CPU stress": "CPU स्ट्रेस",
     "Containers": "कंटेनर",
     "Network": "नेटवर्क",
-    "The test is performed to verify that the CPU can handle a sustained high load for a period of time.": "यह टेस्ट यह सत्यापित करने के लिए किया जाता है कि CPU कुछ समय तक लगातार भारी लोड को संभाल सकता है या नहीं।"
+    "The test is performed to verify that the CPU can handle a sustained high load for a period of time.": "यह टेस्ट यह सत्यापित करने के लिए किया जाता है कि CPU कुछ समय तक लगातार भारी लोड को संभाल सकता है या नहीं।",
+    "GitHub": "GitHub",
+    "Reddit": "Reddit",
+    "TuxCare": "TuxCare",
+    "ELevate": "ELevate",
+    "ALESCo": "ALESCo",
+    "openQA": "openQA",
+    "AlmaLinux-deploy": "AlmaLinux-deploy",
+    "Open Collective": "Open Collective",
+    "IBM POWER": "IBM POWER",
+    "IBM Z": "IBM Z",
+    "EAL1": "EAL1",
+    "FIPS 140-3": "FIPS 140-3",
+    "2021": "2021",
+    "Cybertrust Inc.": ""
 }
