@@ -1311,5 +1311,9 @@
     "When a vulnerability makes the news, the first question is whether you're affected. With SBOMs for AlmaLinux packages, your team can answer that from data instead of checking systems one at a time.": "Cuando una vulnerabilidad llega a los titulares, la primera pregunta es si usted está afectado. Con los SBOM de los paquetes de AlmaLinux, su equipo puede responder a partir de datos en lugar de comprobar los sistemas uno por uno.",
     "Yes, AlmaLinux OS has SBOM support. Packages built on the AlmaLinux Build System have a Software Bill of Materials, and you can generate one for an installer ISO too. They're free, and you don't need a subscription.": "Sí, AlmaLinux OS tiene soporte de SBOM. Los paquetes compilados en el AlmaLinux Build System tienen una Lista de materiales de software, y usted también puede generar una para una imagen ISO de instalación. Los SBOM son gratuitos y no necesita ninguna suscripción.",
     "The AlmaLinux Build System keeps a record of the packages it builds in immudb, an open-source database whose records can't be changed after they're written. That gives you a verifiable trail from the source code to the package you install.": "El AlmaLinux Build System conserva un registro de los paquetes que compila en immudb, una base de datos de código abierto cuyos registros no pueden modificarse una vez escritos. Así usted dispone de un rastro verificable desde el código fuente hasta el paquete que instala.",
-    "Note": "Nota"
+    "Note": "Nota",
+    "24/7 break-and-fix support, plus pay-as-you-go hours for migrations and apps": "Asistencia técnica 24 horas al día, 7 días a la semana para solucionar averías, además de horas de pago por uso para migraciones y aplicaciones",
+    "Can’t afford a reboot?": "¿No te puedes permitir un reinicio?",
+    "Need expert help?": "¿Necesitas ayuda de un experto?",
+    "How TuxCare helps AlmaLinux users": "Cómo ayuda TuxCare a los usuarios de AlmaLinux"
 }
