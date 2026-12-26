@@ -180,7 +180,7 @@
     "Boot": "Boot",
     "community for welcoming us back again.": "社区欢迎我们再次回来。",
     "guide there.": "在那里指导。",
-    "openQA": "开放质量保证",
+    "openQA": "openQA",
     "** - migration to Oracle Linux 9 is available with the": "** - 可迁移至 Oracle Linux 9",
     "The AlmaLinux OS Generic Cloud images are available from our": "AlmaLinux OS 通用云镜像可从我们的",
     "You can also find the": "您还可以找到",
@@ -1179,5 +1179,6 @@
     "Trademark usage policy": "商标使用政策",
     "Use cases": "应用场景",
     "Why AlmaLinux": "为什么选择 AlmaLinux",
-    "10 years": "10年"
+    "10 years": "10年",
+    "TuxCare": "TuxCare"
 }
