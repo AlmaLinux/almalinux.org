@@ -250,7 +250,7 @@
     "errata.full.json for AlmaLinux OS 8": "errata.full.json pre AlmaLinux OS 8",
     "Newsletters": "Newslettery",
     "AlmaLinux Newsletters": "AlmaLinux newslettery",
-    "Stay up to date with the latest AlmaLinux news, releases, and community updates. Subscribe via your preferred channel:": "Byť informovaný o najnovších správach, vydaniach a komunitných noviniek z projektu Alma Linux. Prihláste sa na odber cez svoj preferovaný kanál:",
+    "Stay up to date with the latest AlmaLinux news, releases, and community updates. Subscribe via your preferred channel:": "Byť informovaný o najnovších správach, vydaniach a komunitných noviniek z projektu AlmaLinux. Prihláste sa na odber cez svoj preferovaný kanál:",
     "RSS Feed": "RSS kanál",
     "Subscribe on LinkedIn": "Sledovať na LinkedIn",
     "Individual Member": "Individuálny člen",
@@ -702,5 +702,8 @@
     "Cloud network operating system for Arista switches and routers; userland rebased to AlmaLinux 9 starting with EOS 4.32.": "Cloudový sieťový operačný systém pre prepínače a smerovače Arista; používateľské prostredie prenesené na AlmaLinux 9 od verzie EOS 4.32.",
     "Companies and projects build on AlmaLinux — from downstream Linux distributions to commercial appliances and management platforms. The list below reflects what we know publicly — confirmed entries only.": "Spoločnosti a projekty stavajú na AlmaLinux — od nadväzujúcich distribúcií systému Linux až po komerčné zariadenia a manažmentové platformy. Nižšie uvedený zoznam odráža to, čo je nám verejne známe — iba potvrdené položky.",
     "Conflicts of interest disclosed; interested transactions require approval by disinterested directors. No paid board roles. The Code of Conduct applies.": "Konflikty záujmov sa zverejňujú; transakcie, v ktorých má niekto záujem, vyžadujú schválenie nezainteresovanými členmi správnej rady. Funkcie v správnej rade nie sú platené. Platí Kódex správania.",
-    "Join the community": "Pripojte sa ku komunite"
+    "Join the community": "Pripojte sa ku komunite",
+    "TuxCare": "TuxCare",
+    "EAL1": "EAL1",
+    "Cybertrust Inc.": "Cybertrust Inc."
 }
