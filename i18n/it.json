@@ -315,7 +315,7 @@
     "per election": "per elezione",
     "What we believe": "In cosa crediamo",
     "Elected": "Eletto",
-    "GitHub Sponsors": "Sponsors GitHib",
+    "GitHub Sponsors": "GitHub Sponsors",
     "Afternoon": "Pomeriggio",
     "Independent certification": "Certificazione indipendente",
     "View the GPG keys": "Guarda le chiavi GPG",
@@ -1311,5 +1311,8 @@
     "The AlmaLinux Build System keeps a record of the packages it builds in immudb, an open-source database whose records can't be changed after they're written. That gives you a verifiable trail from the source code to the package you install.": "L'AlmaLinux Build System tiene una registrazione dei pacchetti che produce in immudb, un database open source i cui record non possono essere modificati dopo essere stati scritti. Questo ti offre una traccia verificabile dal codice sorgente al pacchetto che installi.",
     "Packages built on the AlmaLinux Build System, plus installer ISOs": "Pacchetti compilati sull'AlmaLinux Build System, oltre alle ISO di installazione",
     "Note": "Nota",
-    "Yes, AlmaLinux OS has SBOM support. Packages built on the AlmaLinux Build System have a Software Bill of Materials, and you can generate one for an installer ISO too. They're free, and you don't need a subscription.": "Sì, AlmaLinux OS ha il supporto agli SBOM. I pacchetti compilati sull'AlmaLinux Build System hanno un Software Bill of Materials, e puoi generarne uno anche per un'ISO di installazione. Sono gratuiti e non hai bisogno di alcun abbonamento."
+    "Yes, AlmaLinux OS has SBOM support. Packages built on the AlmaLinux Build System have a Software Bill of Materials, and you can generate one for an installer ISO too. They're free, and you don't need a subscription.": "Sì, AlmaLinux OS ha il supporto agli SBOM. I pacchetti compilati sull'AlmaLinux Build System hanno un Software Bill of Materials, e puoi generarne uno anche per un'ISO di installazione. Sono gratuiti e non hai bisogno di alcun abbonamento.",
+    "24/7 break-and-fix support, plus pay-as-you-go hours for migrations and apps": "Assistenza in caso di guasti 24/7, più pagamento all'ora per migrazioni e app",
+    "CIS Benchmark and DISA STIG scripts with controls mapped to FedRAMP and PCI DSS": "Benchmark CIS e script STIG DISA con controlli mappati a FedRAMP e PCI DSS",
+    "Can’t afford a reboot?": "Non puoi permetterti un riavvio?"
 }
